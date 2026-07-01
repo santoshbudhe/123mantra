@@ -1,0 +1,357 @@
+# 07-content-copy.yaml
+
+site:
+  company_name: "1-2-3 Mantra"
+
+  tagline: "We take traditional businesses OFFLINE → ONLINE"
+
+  hero_message: "Your social media creates interest. Your website closes the deal."
+
+  footer_message: "Attract • Build trust • Get contacted • Win customers"
+
+#########################################################
+# Header
+#########################################################
+
+header:
+
+  navigation:
+    - "Our Work"
+    - "How It Works"
+    - "FAQ"
+    - "Contact"
+
+  primary_cta:
+    text: "Get My Free Website Ideas"
+
+#########################################################
+# Hero
+#########################################################
+
+hero:
+
+  eyebrow:
+    "Professional websites for traditional businesses"
+
+  heading:
+    "Turn your business into a website customers trust."
+
+  subheading:
+    >
+      Whether you're a doctor, industrial supplier,
+      waterproofing contractor, manufacturer or service business,
+      we'll help you create a professional website that builds trust
+      and helps more customers contact you.
+
+  primary_cta:
+    "Get My Free Website Ideas"
+
+  secondary_cta:
+    "See Our Work"
+
+#########################################################
+# Trust Strip
+#########################################################
+
+trust_strip:
+
+  items:
+
+    - icon: "10-minutes"
+      title: "10–15 Minutes"
+
+    - icon: "free"
+      title: "Free"
+
+    - icon: "no-obligation"
+      title: "No Obligation"
+
+    - icon: "no-sales-pressure"
+      title: "No Sales Pressure"
+
+    - icon: "safe"
+      title: "Your Information Is Safe"
+
+#########################################################
+# Why Websites Matter
+#########################################################
+
+why_websites_matter:
+
+  heading:
+    "Your customers are already searching online."
+
+  body:
+    >
+      Before calling you, people want to know who you are,
+      what you do, whether they can trust you,
+      and why they should choose your business.
+
+      A professional website answers those questions before
+      you ever receive the phone call.
+
+#########################################################
+# Portfolio
+#########################################################
+
+portfolio:
+
+  heading:
+    "Examples of websites we can create"
+
+  subheading:
+    >
+      Every business is different.
+      These examples show how we tailor each website
+      to match the customer's industry.
+
+#########################################################
+# Benefits
+#########################################################
+
+benefits:
+
+  heading:
+    "Why businesses love working with us"
+
+  cards:
+
+    - title: "Clear direction"
+
+      body:
+        >
+          We help you understand exactly what your website
+          should contain.
+
+    - title: "Fresh ideas"
+
+      body:
+        >
+          We create ideas you probably wouldn't
+          have considered yourself.
+
+    - title: "Expert advice"
+
+      body:
+        >
+          Learn what actually works online
+          before spending money.
+
+    - title: "Confidence before spending"
+
+      body:
+        >
+          See practical ideas first,
+          then decide what you'd like to build.
+
+    - title: "Save time"
+
+      body:
+        >
+          We simplify the entire process
+          so you can stay focused on your business.
+
+#########################################################
+# First Step Is Free
+#########################################################
+
+first_step_free:
+
+  heading:
+    "Your first step is free"
+
+  body:
+    >
+      We'll spend around 10–15 minutes learning about
+      your business and sharing practical website ideas.
+
+      There is absolutely no obligation.
+
+  checklist:
+
+    - "No pressure"
+
+    - "No obligation"
+
+    - "Friendly conversation"
+
+    - "Practical website ideas"
+
+#########################################################
+# What We'll Create
+#########################################################
+
+what_we_create:
+
+  heading:
+    "Here is what we'll create for you"
+
+  cards:
+
+    - "Logo concepts"
+
+    - "Colour palettes"
+
+    - "Homepage concepts"
+
+#########################################################
+# Process
+#########################################################
+
+how_it_works:
+
+  heading:
+    "How it works"
+
+  steps:
+
+    - number: "1"
+
+      title:
+        "We understand your business"
+
+      body:
+        >
+          We learn what makes your business different.
+
+    - number: "2"
+
+      title:
+        "We create ideas"
+
+      body:
+        >
+          We prepare logo ideas,
+          colours and homepage concepts.
+
+    - number: "3"
+
+      title:
+        "You decide"
+
+      body:
+        >
+          If you like the direction,
+          we build your website.
+
+#########################################################
+# Testimonials
+#########################################################
+
+testimonials:
+
+  heading:
+    "What our clients say"
+
+#########################################################
+# FAQ
+#########################################################
+
+faq:
+
+  heading:
+    "Frequently asked questions"
+
+  questions:
+
+    - question:
+        "Do I need to know exactly what I want?"
+
+      answer:
+        >
+          No.
+          Most clients don't.
+          We'll guide you through the process.
+
+    - question:
+        "Is the first discussion really free?"
+
+      answer:
+        >
+          Yes.
+          There is no obligation.
+
+    - question:
+        "How long does the first discussion take?"
+
+      answer:
+        >
+          Usually around 10–15 minutes.
+
+    - question:
+        "Will I see design ideas first?"
+
+      answer:
+        >
+          Yes.
+          We'll create concepts before
+          asking you to commit.
+
+#########################################################
+# Final CTA
+#########################################################
+
+final_cta:
+
+  heading:
+    "Ready to see what's possible?"
+
+  body:
+    >
+      Let's spend 10–15 minutes discussing your business.
+      You'll walk away with practical website ideas,
+      even if you decide not to proceed.
+
+  primary_button:
+    "Get My Free Website Ideas"
+
+#########################################################
+# Footer
+#########################################################
+
+footer:
+
+  tagline:
+    "Attract • Build trust • Get contacted • Win customers"
+
+  copyright:
+    "© 2026 1-2-3 Mantra. All rights reserved."
+
+#########################################################
+# SEO
+#########################################################
+
+seo:
+
+  title:
+    "1-2-3 Mantra | We Take Traditional Businesses Offline to Online"
+
+  description:
+    >
+      We help traditional businesses create professional websites
+      that build trust, attract customers and generate enquiries.
+
+  og_title:
+    "1-2-3 Mantra"
+
+  og_description:
+    >
+      Your social media creates interest.
+      Your website closes the deal.
+
+#########################################################
+# Future Localisation
+#########################################################
+
+localisation:
+
+  default_language: "en"
+
+  supported_languages:
+
+    - "en"
+
+  strategy:
+    >
+      All visible website copy should be loaded from this file.
+      React components should not hardcode user-facing text.

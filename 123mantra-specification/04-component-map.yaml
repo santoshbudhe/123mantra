@@ -1,0 +1,201 @@
+# 04-component-map.yaml
+
+application:
+  architecture: "Component Based"
+  framework: "React"
+  styling: "Tailwind CSS"
+  language: "TypeScript"
+
+page:
+  HomePage:
+    children:
+      - Header
+      - HeroSection
+      - TrustStrip
+      - WhyWebsitesMatterSection
+      - PortfolioSection
+      - BenefitsSection
+      - FirstStepFreeSection
+      - WhatWeCreateSection
+      - HowItWorksSection
+      - TestimonialsSection
+      - FAQSection
+      - FinalCTASection
+      - Footer
+
+components:
+
+  Header:
+    reusable: true
+    assets:
+      logo: "branding/01-logo-primary.png"
+    children:
+      - DesktopNavigation
+      - MobileNavigation
+
+  HeroSection:
+    reusable: true
+    assets:
+      desktop: "hero/06-hero-desktop.png"
+      mobile: "hero/05-hero-mobile.png"
+    children:
+      - HeroContent
+      - HeroImage
+
+  TrustStrip:
+    reusable: true
+    children:
+      - TrustCard
+    icons:
+      - trust/11-icon-10-minutes.svg
+      - trust/12-icon-free.svg
+      - trust/13-icon-no-obligation.svg
+      - trust/14-icon-no-sales-pressure.svg
+      - trust/15-icon-your-information-safe.svg
+
+  WhyWebsitesMatterSection:
+    reusable: true
+    children:
+      - TextBlock
+      - Illustration
+
+  PortfolioSection:
+    reusable: true
+    children:
+      - SectionHeading
+      - PortfolioCarousel
+      - PortfolioCard
+
+    portfolio_cards:
+      - Waterproofing
+      - Homeopathy
+      - BodyStation
+      - BearingAndBearings
+      - RamAndCo
+      - Mukramin
+
+  BenefitsSection:
+    reusable: true
+    children:
+      - BenefitGrid
+      - BenefitCard
+
+    icons:
+      - benefits/16-icon-clear-direction.svg
+      - benefits/17-icon-fresh-ideas.svg
+      - benefits/18-icon-expert-advice.svg
+      - benefits/19-icon-confidence-before-spending.svg
+      - benefits/20-icon-save-time.svg
+
+  FirstStepFreeSection:
+    reusable: true
+    children:
+      - Checklist
+      - CTAButton
+
+  WhatWeCreateSection:
+    reusable: true
+    children:
+      - ConceptCard
+
+    concept_cards:
+      - LogoConcepts
+      - ColourPalettes
+      - HomepageConcepts
+
+  HowItWorksSection:
+    reusable: true
+    children:
+      - StepCard
+
+    steps:
+      - StepOne
+      - StepTwo
+      - StepThree
+
+  TestimonialsSection:
+    reusable: true
+    children:
+      - TestimonialCarousel
+      - TestimonialCard
+
+    avatars:
+      - avatars/26-avatar-janardhana-rao.png
+      - avatars/27-avatar-dr-mallikarjun-rao.png
+      - avatars/28-avatar-jacky.png
+
+  FAQSection:
+    reusable: true
+    children:
+      - Accordion
+
+  FinalCTASection:
+    reusable: true
+    assets:
+      illustration: "illustrations/07-cta-illustration.png"
+
+    children:
+      - CTAContent
+      - CTAIllustration
+      - CTAButton
+
+  Footer:
+    reusable: true
+    assets:
+      logo: "branding/02-logo-white.png"
+
+    children:
+      - FooterLinks
+      - SocialLinks
+      - Copyright
+
+responsive:
+
+  mobile:
+    strategy: "Mobile First"
+    layout: "Vertical"
+
+  desktop:
+    strategy: "Independent Desktop Layout"
+    layout: "Grid"
+
+rules:
+
+  - "Every section must be its own React component."
+
+  - "Components must not contain hardcoded images."
+
+  - "All images imported from src/assets."
+
+  - "Text should be easily editable."
+
+  - "Desktop and mobile styling should remain independent."
+
+  - "Reuse cards wherever possible."
+
+  - "Avoid duplicate code."
+
+  - "Use composition over large monolithic components."
+
+  - "Lazy load portfolio images."
+
+  - "Use semantic HTML."
+
+  - "Maintain accessibility."
+
+component_tree:
+
+  HomePage
+    ├── Header
+    ├── HeroSection
+    ├── TrustStrip
+    ├── WhyWebsitesMatterSection
+    ├── PortfolioSection
+    ├── BenefitsSection
+    ├── FirstStepFreeSection
+    ├── WhatWeCreateSection
+    ├── HowItWorksSection
+    ├── TestimonialsSection
+    ├── FAQSection
+    ├── FinalCTASection
+    └── Footer

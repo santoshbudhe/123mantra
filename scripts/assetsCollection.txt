@@ -1,0 +1,41 @@
+assets/
+  123mantra/
+    branding/
+      logo-primary.png
+      logo-white.png
+      favicon.png
+      og-image.png
+
+    hero/
+      mobile-hero.webp
+      desktop-hero.webp
+
+    illustrations/
+      final-cta.webp
+      logo-concepts.webp
+      colour-palettes.webp
+      homepage-concepts.webp
+
+    icons/
+      clock.svg
+      gift.svg
+      handshake.svg
+      shield-heart.svg
+      lock.svg
+      clear-direction.svg
+      fresh-ideas.svg
+      expert-advice.svg
+      confidence.svg
+      save-time.svg
+
+    portfolio/
+      waterproofing.webp
+      homeopathy.webp
+      body-station.webp
+      bearings.webp
+      ram-co.webp
+
+    testimonials/
+      janardhana-rao.webp
+      mallikarjun-rao.webp
+      jacky.webp

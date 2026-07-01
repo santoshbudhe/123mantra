@@ -1,0 +1,152 @@
+# 03-homepage.yaml
+homepage:
+  name: "1-2-3 Mantra Homepage"
+  status: "LOCKED"
+  instruction: "Do not redesign. Follow approved desktop and mobile mocks."
+
+sections:
+  - id: "header"
+    component: "Header"
+    content:
+      logo: "src/assets/branding/01-logo-primary.png"
+      navigation:
+        - "Work"
+        - "Process"
+        - "FAQ"
+        - "Contact"
+      cta: "Get Free Website Ideas"
+    behaviour:
+      mobile: "Logo left, compact header, menu/CTA as per locked mock"
+      desktop: "Full navigation as per locked mock"
+
+  - id: "hero"
+    component: "HeroSection"
+    headline: "Your social media creates interest. Your website closes the deal."
+    subheadline: "We help traditional businesses move OFFLINE → ONLINE with clear, trusted websites."
+    primary_cta: "Get My Free Website Ideas"
+    secondary_cta: "See Our Work"
+    assets:
+      mobile: "src/assets/hero/05-hero-mobile.png"
+      desktop: "src/assets/hero/06-hero-desktop.png"
+    rules:
+      - "Hero image must contain no text, buttons, logos, or trust badges."
+      - "React renders all headline, subtitle, and CTA text."
+
+  - id: "trust_strip"
+    component: "TrustStrip"
+    items:
+      - text: "10–15 minutes"
+        icon: "src/assets/icons/trust/11-icon-10-minutes.svg"
+      - text: "Free"
+        icon: "src/assets/icons/trust/12-icon-free.svg"
+      - text: "No obligation"
+        icon: "src/assets/icons/trust/13-icon-no-obligation.svg"
+      - text: "No sales pressure"
+        icon: "src/assets/icons/trust/14-icon-no-sales-pressure.svg"
+      - text: "Your information is safe"
+        icon: "src/assets/icons/trust/15-icon-your-information-safe.svg"
+
+  - id: "why_websites_matter"
+    component: "WhyWebsitesMatter"
+    heading: "A good website helps people trust you before they contact you."
+    body: "Many customers check your business online before calling. Your website should explain who you are, what you do, and why they should trust you."
+
+  - id: "portfolio"
+    component: "PortfolioSection"
+    heading: "Websites we can create for businesses like yours"
+    cards:
+      - title: "Waterproofing Business"
+        image: "src/assets/portfolio/21-project-waterproofing.png"
+      - title: "Homeopathy Doctor"
+        image: "src/assets/portfolio/22-project-homeopathy.png"
+      - title: "Gym Website"
+        image: "src/assets/portfolio/23-project-body-station.png"
+      - title: "Industrial Bearings Supplier"
+        image: "src/assets/portfolio/24-project-bearing-and-bearings.png"
+      - title: "Pre-Owned Car Dealer"
+        image: "src/assets/portfolio/25-project-ram-and-co.png"
+      - title: "Industrial Product Supplier"
+        image: "src/assets/portfolio/26-project-mukramin.png"
+
+  - id: "benefits"
+    component: "BenefitsSection"
+    heading: "Why businesses love working with us"
+    items:
+      - title: "Clear direction"
+        icon: "src/assets/icons/benefits/16-icon-clear-direction.svg"
+      - title: "Fresh ideas"
+        icon: "src/assets/icons/benefits/17-icon-fresh-ideas.svg"
+      - title: "Expert advice"
+        icon: "src/assets/icons/benefits/18-icon-expert-advice.svg"
+      - title: "Confidence before spending"
+        icon: "src/assets/icons/benefits/19-icon-confidence-before-spending.svg"
+      - title: "Save time"
+        icon: "src/assets/icons/benefits/20-icon-save-time.svg"
+
+  - id: "first_step_free"
+    component: "FirstStepFreeSection"
+    heading: "Your first step is free"
+    body: "We will understand your business and show you practical website ideas before you spend anything."
+    checklist:
+      - "No pressure"
+      - "No obligation"
+      - "Simple explanation"
+      - "Practical ideas"
+
+  - id: "what_we_create"
+    component: "WhatWeCreateSection"
+    heading: "Here is what we will create for you"
+    cards:
+      - title: "Logo concepts"
+        image: "src/assets/concepts/08-logo-concepts.png"
+      - title: "Colour palettes"
+        image: "src/assets/concepts/09-colour-palettes.png"
+      - title: "Homepage concepts"
+        image: "src/assets/concepts/10-homepage-concepts.png"
+    placement_rule: "Place this section below First Step is Free and above Benefits if matching latest mobile mock."
+
+  - id: "how_it_works"
+    component: "HowItWorksSection"
+    heading: "How it works"
+    steps:
+      - number: "1"
+        title: "We understand your business"
+      - number: "2"
+        title: "We create website ideas"
+      - number: "3"
+        title: "You decide what to build"
+
+  - id: "testimonials"
+    component: "TestimonialsSection"
+    heading: "What clients say"
+    testimonials:
+      - name: "K Janardhana Rao"
+        avatar: "src/assets/avatars/26-avatar-janardhana-rao.png"
+      - name: "Dr. Mallikarjun Rao"
+        avatar: "src/assets/avatars/27-avatar-dr-mallikarjun-rao.png"
+      - name: "Jacky"
+        avatar: "src/assets/avatars/28-avatar-jacky.png"
+
+  - id: "faq"
+    component: "FaqSection"
+    heading: "Questions business owners ask"
+    items:
+      - question: "Do I need to know what design I want?"
+        answer: "No. We help you understand what will work for your business."
+      - question: "Is the first discussion really free?"
+        answer: "Yes. The first step is free and there is no obligation."
+      - question: "Will I get practical ideas?"
+        answer: "Yes. You will see logo, colour, and homepage direction before deciding."
+
+  - id: "final_cta"
+    component: "FinalCTASection"
+    heading: "Ready to see what is possible?"
+    subheading: "Takes just 10–15 minutes."
+    cta: "Get My Free Website Ideas"
+    asset: "src/assets/illustrations/07-cta-illustration.png"
+
+  - id: "footer"
+    component: "Footer"
+    logo: "src/assets/branding/02-logo-white.png"
+    tagline: "Attract • Build trust • Get contacted • Win customers"
+    background: "dark"

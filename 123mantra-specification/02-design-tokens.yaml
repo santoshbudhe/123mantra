@@ -1,0 +1,203 @@
+# 02-design-tokens.yaml
+design_tokens:
+  brand:
+    name: "1-2-3 Mantra"
+    personality:
+      - modern
+      - premium
+      - minimal
+      - friendly
+      - professional
+
+  colours:
+    primary_black: "#111111"
+    primary_blue: "#123F8F"
+    primary_gold: "#F5B21A"
+
+    white: "#FFFFFF"
+    off_white: "#FFFDF7"
+    cream: "#FFF7E6"
+    light_blue: "#EEF5FF"
+    light_gold: "#FFF3CC"
+
+    text_primary: "#111827"
+    text_secondary: "#4B5563"
+    text_muted: "#6B7280"
+
+    border_light: "#E5E7EB"
+    border_soft: "#F1F5F9"
+
+    surface_white: "#FFFFFF"
+    surface_soft: "#F8FAFC"
+    surface_dark: "#111827"
+
+  typography:
+    font_family:
+      primary: "Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+      fallback: "Arial, sans-serif"
+
+    scale:
+      mobile:
+        hero_heading: "36px"
+        section_heading: "28px"
+        card_heading: "20px"
+        body: "16px"
+        small: "14px"
+
+      desktop:
+        hero_heading: "64px"
+        section_heading: "42px"
+        card_heading: "24px"
+        body: "18px"
+        small: "15px"
+
+    weights:
+      regular: 400
+      medium: 500
+      semibold: 600
+      bold: 700
+      extrabold: 800
+
+    line_height:
+      tight: 1.05
+      heading: 1.15
+      body: 1.6
+      small: 1.45
+
+  spacing:
+    section:
+      mobile_y: "64px"
+      desktop_y: "96px"
+
+    container:
+      mobile_x: "20px"
+      tablet_x: "40px"
+      desktop_x: "80px"
+      max_width: "1200px"
+
+    gap:
+      xs: "8px"
+      sm: "12px"
+      md: "16px"
+      lg: "24px"
+      xl: "32px"
+      xxl: "48px"
+
+  radius:
+    sm: "8px"
+    md: "12px"
+    lg: "20px"
+    xl: "28px"
+    full: "999px"
+
+  shadows:
+    soft: "0 12px 30px rgba(17, 24, 39, 0.08)"
+    medium: "0 20px 50px rgba(17, 24, 39, 0.12)"
+    card: "0 10px 24px rgba(17, 24, 39, 0.08)"
+    glow_gold: "0 0 32px rgba(245, 178, 26, 0.35)"
+    glow_blue: "0 0 32px rgba(18, 63, 143, 0.25)"
+
+  buttons:
+    primary:
+      background: "#F5B21A"
+      text: "#111111"
+      hover_background: "#E6A414"
+      border: "none"
+      radius: "999px"
+      font_weight: 700
+
+    secondary:
+      background: "#FFFFFF"
+      text: "#123F8F"
+      border: "1px solid #E5E7EB"
+      radius: "999px"
+      font_weight: 600
+
+    dark:
+      background: "#111111"
+      text: "#FFFFFF"
+      hover_background: "#000000"
+      radius: "999px"
+      font_weight: 700
+
+  cards:
+    default:
+      background: "#FFFFFF"
+      border: "1px solid #E5E7EB"
+      radius: "20px"
+      shadow: "0 10px 24px rgba(17, 24, 39, 0.08)"
+
+    highlighted:
+      background: "#FFF7E6"
+      border: "1px solid rgba(245, 178, 26, 0.35)"
+      radius: "24px"
+      shadow: "0 20px 50px rgba(17, 24, 39, 0.12)"
+
+  icons:
+    style: "Lucide-style SVG"
+    stroke_width: 2
+    default_size: "24px"
+    trust_icon_size: "28px"
+    benefits_icon_size: "32px"
+    colours:
+      primary: "#123F8F"
+      accent: "#F5B21A"
+      dark: "#111111"
+
+  imagery:
+    rules:
+      - "Images must support the layout, not replace UI."
+      - "No text should be baked into hero images."
+      - "No CTA buttons inside images."
+      - "No logos inside hero images."
+      - "Use transparent PNG for illustrations where possible."
+      - "Use PNG/WebP for hero and portfolio visuals."
+
+  layout:
+    breakpoints:
+      mobile: "0px"
+      tablet: "768px"
+      desktop: "1024px"
+      wide: "1440px"
+
+    container:
+      mobile:
+        width: "100%"
+        padding_x: "20px"
+      desktop:
+        max_width: "1200px"
+        padding_x: "80px"
+
+  animation:
+    general:
+      duration: "180ms"
+      easing: "ease-out"
+      style: "subtle, premium, not flashy"
+
+    allowed:
+      - "soft fade-in"
+      - "slight translate-up"
+      - "gentle hover lift"
+      - "subtle glow on CTA"
+
+    avoid:
+      - "large bouncing animations"
+      - "continuous distracting movement"
+      - "heavy parallax"
+      - "animation that affects readability"
+
+  accessibility:
+    focus_ring:
+      colour: "#F5B21A"
+      width: "2px"
+      offset: "3px"
+
+    contrast:
+      rule: "All text must remain readable on assigned backgrounds."
+
+  implementation_notes:
+    - "Use these tokens as the visual source of truth."
+    - "Do not create new colours unless required."
+    - "Do not change locked mock spacing visually."
+    - "Use Tailwind utility classes mapped to these tokens."
+    - "When exact match conflicts with mock, mock wins."

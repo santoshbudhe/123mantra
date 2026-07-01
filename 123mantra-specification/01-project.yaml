@@ -1,0 +1,306 @@
+# 01-project.yaml
+project:
+  name: "1-2-3 Mantra"
+  type: "single-page marketing website"
+  purpose: "Agency website for helping traditional businesses move OFFLINE → ONLINE"
+  status:
+    desktop_homepage: "LOCKED"
+    mobile_homepage: "LOCKED"
+    instruction: "Do not redesign. Implement the approved layouts only."
+
+brand:
+  company_name: "1-2-3 Mantra"
+  message: "We take traditional businesses OFFLINE → ONLINE"
+  tone:
+    - modern
+    - premium
+    - minimal
+    - friendly
+    - professional
+  audience:
+    - industrial suppliers
+    - electrical businesses
+    - waterproofing companies
+    - doctors
+    - service businesses
+    - manufacturers
+    - small businesses
+
+technology:
+  frontend:
+    framework: "React"
+    language: "TypeScript"
+    styling: "Tailwind CSS"
+  backend:
+    hosting: "Firebase Hosting"
+    database: "Firestore-ready, but homepage should work without database dependency"
+  deployment:
+    platform: "Firebase"
+    domain: "123mantra.com"
+
+core_rules:
+  - "Do not redesign the desktop homepage."
+  - "Do not redesign the mobile homepage."
+  - "Do not change approved layout, spacing, typography, or colours unless explicitly requested."
+  - "React must render all text, buttons, headings, and UI content."
+  - "Hero images must not contain text, buttons, logos, trust badges, or CTA elements."
+  - "Use assets only as visual support."
+  - "Mobile and desktop layouts may have separate responsive rules."
+  - "Do not let desktop CSS accidentally affect mobile layout."
+  - "Use semantic HTML."
+  - "Keep performance lightweight."
+
+asset_structure:
+  base_path: "src/assets"
+  folders:
+    branding:
+      path: "src/assets/branding"
+      files:
+        - "01-logo-primary.png"
+        - "01-logo-primary.svg"
+        - "02-logo-white.png"
+        - "03-favicon.png"
+        - "04-open-graph-image.png"
+        - "arrowMarkFree.png"
+
+    favicon:
+      path: "public"
+      files:
+        - "favicon.ico"
+        - "favicon-16x16.png"
+        - "favicon-32x32.png"
+        - "favicon-48x48.png"
+        - "apple-touch-icon.png"
+        - "android-chrome-192x192.png"
+        - "android-chrome-512x512.png"
+
+    hero:
+      path: "src/assets/hero"
+      files:
+        - "05-hero-mobile.png"
+        - "06-hero-desktop.png"
+
+    illustrations:
+      path: "src/assets/illustrations"
+      files:
+        - "07-cta-illustration.png"
+
+    concepts:
+      path: "src/assets/concepts"
+      files:
+        - "08-logo-concepts.png"
+        - "09-colour-palettes.png"
+        - "10-homepage-concepts.png"
+
+    icons:
+      trust:
+        path: "src/assets/icons/trust"
+        files:
+          - "11-icon-10-minutes.svg"
+          - "12-icon-free.svg"
+          - "13-icon-no-obligation.svg"
+          - "14-icon-no-sales-pressure.svg"
+          - "15-icon-your-information-safe.svg"
+      benefits:
+        path: "src/assets/icons/benefits"
+        files:
+          - "16-icon-clear-direction.svg"
+          - "17-icon-fresh-ideas.svg"
+          - "18-icon-expert-advice.svg"
+          - "19-icon-confidence-before-spending.svg"
+          - "20-icon-save-time.svg"
+
+    portfolio:
+      path: "src/assets/portfolio"
+      files:
+        - "21-project-waterproofing.png"
+        - "22-project-homeopathy.png"
+        - "23-project-body-station.png"
+        - "24-project-bearing-and-bearings.png"
+        - "25-project-ram-and-co.png"
+        - "26-project-mukramin.png"
+
+    avatars:
+      path: "src/assets/avatars"
+      files:
+        - "26-avatar-janardhana-rao.png"
+        - "27-avatar-dr-mallikarjun-rao.png"
+        - "28-avatar-jacky.png"
+
+    mocks:
+      path: "src/assets/mocks"
+      files:
+        - "desktopMock.jpg"
+        - "desktopMockGrid.png"
+        - "mobileMock.png"
+        - "mobileMockGrid.png"
+
+design_tokens:
+  colours:
+    black: "#111111"
+    blue: "#123F8F"
+    gold: "#F5B21A"
+    white: "#FFFFFF"
+    off_white: "#FFFDF7"
+    light_background: "#F8FAFC"
+    text_primary: "#111827"
+    text_secondary: "#4B5563"
+    border_light: "#E5E7EB"
+
+  typography:
+    font_family: "Use existing approved mock typography or nearest clean sans-serif."
+    heading_style: "Bold, clear, friendly, premium."
+    body_style: "Readable, calm, conversational."
+
+  buttons:
+    primary:
+      background: "gold"
+      text: "black"
+      style: "rounded, high-contrast, clear CTA"
+    secondary:
+      background: "white or transparent"
+      text: "blue or black"
+      style: "subtle border where needed"
+
+responsive:
+  approach: "mobile-first"
+  breakpoints:
+    mobile: "0px - 767px"
+    tablet: "768px - 1023px"
+    desktop: "1024px and above"
+    wide: "1440px and above"
+  mobile_rules:
+    - "Follow locked mobile mock."
+    - "Use compact vertical flow."
+    - "Use horizontal carousels where shown in mock."
+    - "Avoid desktop spacing leaking into mobile."
+  desktop_rules:
+    - "Follow locked desktop mock."
+    - "Use max-width containers."
+    - "Maintain premium whitespace."
+    - "Do not overcrowd sections."
+
+homepage_sections:
+  order:
+    - id: "header"
+      name: "Header"
+      purpose: "Brand identity and navigation"
+
+    - id: "hero"
+      name: "Hero"
+      purpose: "Explain OFFLINE → ONLINE transformation"
+      asset_mobile: "src/assets/hero/05-hero-mobile.png"
+      asset_desktop: "src/assets/hero/06-hero-desktop.png"
+
+    - id: "trust_strip"
+      name: "Trust Strip"
+      purpose: "Reduce hesitation and make first contact feel safe"
+
+    - id: "why_websites_matter"
+      name: "Why Websites Matter"
+      purpose: "Explain why small businesses need websites"
+
+    - id: "portfolio"
+      name: "Portfolio"
+      purpose: "Show real examples of websites created"
+
+    - id: "benefits"
+      name: "Why Businesses Love Working With Us"
+      purpose: "Show clear direction, fresh ideas, expert advice, confidence, and time-saving"
+
+    - id: "first_step_free"
+      name: "First Step is Free"
+      purpose: "Explain that the first discussion has no pressure"
+
+    - id: "what_we_create"
+      name: "Here Is What We Will Create For You"
+      purpose: "Show logo concepts, colour palettes, and homepage concepts"
+      assets:
+        - "src/assets/concepts/08-logo-concepts.png"
+        - "src/assets/concepts/09-colour-palettes.png"
+        - "src/assets/concepts/10-homepage-concepts.png"
+
+    - id: "how_it_works"
+      name: "How It Works"
+      purpose: "Explain simple 1-2-3 process"
+
+    - id: "testimonials"
+      name: "Testimonials"
+      purpose: "Build trust using client feedback"
+
+    - id: "faq"
+      name: "FAQ"
+      purpose: "Answer common objections"
+
+    - id: "final_cta"
+      name: "Final CTA"
+      purpose: "Encourage user to request free website ideas"
+      asset: "src/assets/illustrations/07-cta-illustration.png"
+
+    - id: "footer"
+      name: "Footer"
+      purpose: "Brand close, contact, trust, and final navigation"
+
+seo:
+  title: "1-2-3 Mantra | We Take Traditional Businesses Offline to Online"
+  description: "1-2-3 Mantra helps small and traditional businesses create premium websites, build trust, and get contacted by more customers."
+  open_graph:
+    image: "src/assets/branding/04-open-graph-image.png"
+    type: "website"
+    site_name: "1-2-3 Mantra"
+  favicon:
+    ico: "public/favicon.ico"
+    png_32: "public/favicon-32x32.png"
+    apple_touch_icon: "public/apple-touch-icon.png"
+
+performance:
+  image_rules:
+    - "Use PNG/WebP where appropriate."
+    - "Use lazy loading for below-the-fold images."
+    - "Do not embed text into images."
+    - "Use proper alt text."
+  targets:
+    lighthouse_performance: "90+"
+    lighthouse_accessibility: "90+"
+    lighthouse_seo: "90+"
+
+accessibility:
+  requirements:
+    - "All buttons must have accessible labels."
+    - "Images must have meaningful alt text or empty alt when decorative."
+    - "Colour contrast must remain readable."
+    - "Keyboard navigation should work."
+    - "Headings should follow logical order."
+
+code_conventions:
+  components_path: "src/components"
+  pages_path: "src/pages"
+  assets_import_style: "Import assets directly from src/assets where used."
+  naming:
+    components: "PascalCase"
+    files: "PascalCase.tsx for components"
+    css: "Tailwind utility classes preferred"
+  recommended_components:
+    - "Header"
+    - "HeroSection"
+    - "TrustStrip"
+    - "WhyWebsitesMatter"
+    - "PortfolioSection"
+    - "BenefitsSection"
+    - "FirstStepFreeSection"
+    - "WhatWeCreateSection"
+    - "HowItWorksSection"
+    - "TestimonialsSection"
+    - "FaqSection"
+    - "FinalCtaSection"
+    - "Footer"
+
+implementation_instruction:
+  codex:
+    - "Read this project YAML before making code changes."
+    - "Use the locked mocks as the source of layout truth."
+    - "Do not invent new sections."
+    - "Do not change asset filenames."
+    - "Do not replace approved assets."
+    - "Keep the website simple, polished, and production-ready."
+    - "Ask before making any design-level change."

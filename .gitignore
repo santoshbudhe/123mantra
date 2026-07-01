@@ -1,0 +1,79 @@
+# -----------------------------
+# Logs
+# -----------------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# -----------------------------
+# Dependencies
+# -----------------------------
+node_modules/
+
+# -----------------------------
+# Build output
+# -----------------------------
+dist/
+dist-ssr/
+coverage/
+
+# -----------------------------
+# Environment variables
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# Firebase / Google Cloud secrets
+# -----------------------------
+serviceAccountKey.json
+firebase-service-account.json
+*.pem
+*.key
+*.p12
+
+# -----------------------------
+# Local files
+# -----------------------------
+*.local
+
+# -----------------------------
+# Editor directories and files
+# -----------------------------
+.vscode/*
+!.vscode/extensions.json
+
+.idea/
+.DS_Store
+Thumbs.db
+
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+
+# -----------------------------
+# Misc
+# -----------------------------
+tmp/
+temp/
+.cache/
+
+# Codex temporary files
+.codex-remote-attachments/
+
+# Firebase local cache
+.firebase/
+
+# Temporary files
+.tmp/
+
+# Service account key
+serviceAccountKey.json
